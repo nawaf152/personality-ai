@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+نتيجتك الشخصية
+</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="card" id="result-card">
+
+
+<h1>
+🧠 تحليلك الشخصي
+</h1>
+
+
+<h2>
+{{ profile.summary }}
+</h2>
+
+
+
+<h3>
+✨ أبرز صفاتك
+</h3>
+
+
+<ul>
+
+{% for item in profile.strengths %}
+
+<li>
+{{ item }}
+</li>
+
+{% endfor %}
+
+</ul>
+
+
+
+<p>
+هذا التحليل ترفيهي مبني على أنماط شخصية عامة.
+</p>
+
+
+
+{% include "components/ad.html" %}
+
+
+
+<h3>
+شارك نتيجتك مع أصدقائك
+</h3>
+
+
+
+<button onclick="copyLink()">
+📋 نسخ الرابط
+</button>
+
+
+
+<br><br>
+
+
+
+<a id="whatsapp"
+target="_blank">
+
+<button>
+💬 مشاركة واتساب
+</button>
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+
+
+<script>
+
+
+let link = window.location.href;
+
+
+
+function copyLink(){
+
+navigator.clipboard.writeText(link);
+
+alert("تم نسخ رابط النتيجة");
+
+}
+
+
+
+let message =
+"🧠 اكتشفت شخصيتي من اختبار تحليل الشخصية\n\n" +
+"اكتشف شخصيتك أنت أيضاً:\n" +
+link;
+
+
+
+document.getElementById("whatsapp").href =
+"https://wa.me/?text=" + 
+encodeURIComponent(message);
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,210 @@
+* {
+    box-sizing: border-box;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+
+body {
+    margin: 0;
+    background: #f7f8fc;
+    direction: rtl;
+    color: #222;
+}
+
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+}
+
+
+h2 {
+    color: #333;
+}
+
+
+p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+
+button {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+button:hover {
+    opacity: 0.9;
+}
+
+
+.option {
+
+    display: block;
+    background: #f1f2f8;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 15px;
+    cursor: pointer;
+
+}
+
+
+.option:hover {
+
+    background: #e5e7ff;
+
+}
+
+
+.ad-box {
+
+    height: 90px;
+    background: #eeeeee;
+    border-radius: 15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#777;
+    margin:25px 0;
+
+}
+
+
+.progress {
+
+    background:#eee;
+    border-radius:20px;
+    height:12px;
+    overflow:hidden;
+
+}
+
+
+.progress-bar {
+
+    height:100%;
+    background:#4f46e5;
+
+}
+
+.option input {
+    display: none;
+}
+
+
+.option {
+
+    transition: 0.3s;
+
+}
+
+
+.option:has(input:checked) {
+
+    background: #dbeafe;
+    border: 2px solid #4f46e5;
+
+}
+
+
+.option span {
+
+    font-size: 18px;
+
+}
+
+
+
+.progress {
+
+    background:#e5e7eb;
+    height:12px;
+    border-radius:20px;
+    overflow:hidden;
+
+}
+
+
+.progress-bar {
+
+    background:#4f46e5;
+    height:100%;
+    transition:0.5s;
+
+}
+#result-card {
+
+    text-align:right;
+
+}
+
+
+#result-card li {
+
+    background:#f1f5f9;
+
+    margin:10px 0;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    list-style:none;
+
+}
+
+
+
+#result-card button {
+
+    width:100%;
+
+    margin-top:20px;
+
+}
+#result-card button {
+
+    width:100%;
+    margin-top:10px;
+
+}
+
+
+#result-card h2 {
+
+    background:#f1f5f9;
+    padding:20px;
+    border-radius:15px;
+
+}
+
+
+#result-card ul {
+
+    padding:0;
+
+}

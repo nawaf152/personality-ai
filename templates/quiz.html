@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+اختبار الشخصية
+</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="card">
+
+
+<h1>
+🧠 اكتشف شخصيتك
+</h1>
+
+
+<p>
+السؤال {{ number }} من {{ total }}
+</p>
+
+
+
+<div class="progress">
+
+<div class="progress-bar"
+style="width: {{ (number / total) * 100 }}%;">
+</div>
+
+</div>
+
+
+
+<br>
+
+
+<h2>
+{{ question.question }}
+</h2>
+
+
+
+<form action="/quiz/{{ number }}/answer" method="post">
+
+
+
+{% for key, option in question.options.items() %}
+
+
+<label class="option">
+
+
+<input 
+type="radio"
+name="answer"
+value="{{ key }}"
+required
+>
+
+
+<span>
+{{ option.text }}
+</span>
+
+
+</label>
+
+
+
+{% endfor %}
+
+
+
+<br>
+
+
+<button type="submit">
+التالي
+</button>
+
+
+</form>
+
+
+
+</div>
+
+
+</div>
+
+
+</body>
+
+</html>
